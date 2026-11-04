@@ -1,0 +1,59 @@
+{
+  "source_notebook_sha256": "f87bc0813ad6014fc3879c6af28f43b4679764f9a280f5521eea7a7a34ab8db9",
+  "source_notebook_preserved_byte_for_byte": true,
+  "figures": [
+    {
+      "file": "figures/training_samples.png",
+      "notebook_cell_one_based": 19,
+      "sha256": "68803665771d9bed844ccaf15124fee63bf210bd402b68cb18773081b594bc04"
+    },
+    {
+      "file": "figures/augmentation_gallery.png",
+      "notebook_cell_one_based": 22,
+      "sha256": "909f902c1db992695ab76a179142b23503a4d9e2e791f7800d9bf3a213d92e41"
+    },
+    {
+      "file": "figures/validation_comparison.png",
+      "notebook_cell_one_based": 34,
+      "sha256": "0823935825ccb7484429cd97e765bfd97a72eed903df2bc9d59876c5d080d212"
+    },
+    {
+      "file": "figures/confusion_matrix.png",
+      "notebook_cell_one_based": 40,
+      "sha256": "6514a38e227594ab9497d5169c36928d2055e70fd63daca7cc41df4329a8fc86"
+    },
+    {
+      "file": "figures/test_predictions.png",
+      "notebook_cell_one_based": 40,
+      "sha256": "184bdec64d355d096dfbec0b6065501afc2b21d7e45a0f2ea5d859abb8b318cb"
+    },
+    {
+      "file": "figures/test_errors.png",
+      "notebook_cell_one_based": 40,
+      "sha256": "0c13ae447ab4373f3a605e1eda09df51003b0474bb00efc7a259e2367bf3af65"
+    },
+    {
+      "file": "figures/test_curves_transfer_moderate.png",
+      "notebook_cell_one_based": 43,
+      "sha256": "8cab3995d8dc8340feb4652c70f5a215474e735a80aef3238f69fed89ac24089"
+    },
+    {
+      "file": "figures/test_curves_transfer_stronger.png",
+      "notebook_cell_one_based": 43,
+      "sha256": "367c52b26d2c3b277911ed33fbf5493aed965ed1e593212731f12ec323d37b85"
+    }
+  ],
+  "execution_note": "Saved outputs were inspected; no training or model inference was rerun during packaging.",
+  "original_drive_archive_included": false,
+  "missing_original_evidence": [
+    "selection_frozen.json",
+    "full precision final_results.json",
+    "per epoch CSV histories",
+    "prediction probability arrays",
+    "checkpoint binaries"
+  ],
+  "model_checkpoints_policy": "Keep privately in Drive. Do not upload large checkpoints to this source repository.",
+  "original_notebook_file": "evidence/original_executed_notebook.ipynb",
+  "published_notebook_sha256": "fd741d3c9c134739486cf69870e73c1b86de91e254e29de48aad2a3c57855d51",
+  "notebook_documentation_update": "Only Markdown cells 1 and 44 refreshed, including the public repository and assignment-folder URLs; all code cells and saved outputs unchanged."
+}

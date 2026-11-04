@@ -1,0 +1,4 @@
+# Preserve the exact bytes of executed notebooks and hashed evidence.
+* -text
+*.png binary
+*.pdf binary

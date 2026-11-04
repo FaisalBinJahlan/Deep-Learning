@@ -1,0 +1,64 @@
+{
+  "provenance": "Extracted from the supplied executed notebook; not the original Drive final_results.json.",
+  "loss_precision": "Six decimals as printed; full precision requires the original results archive.",
+  "metrics": [
+    {
+      "evaluation": "Baseline test",
+      "loss": 0.652656,
+      "accuracy": 0.7786,
+      "correct": 7786,
+      "n": 10000
+    },
+    {
+      "evaluation": "Validation-selected scratch model test",
+      "loss": 0.13329,
+      "accuracy": 0.9702,
+      "correct": 9702,
+      "n": 10000
+    },
+    {
+      "evaluation": "Selected validation",
+      "loss": 0.069044,
+      "accuracy": 0.9962,
+      "correct": 4981,
+      "n": 5000
+    },
+    {
+      "evaluation": "Selected full clean training set",
+      "loss": 0.056043,
+      "accuracy": 0.9998,
+      "correct": 44991,
+      "n": 45000
+    },
+    {
+      "evaluation": "Selected final test",
+      "loss": 0.074159,
+      "accuracy": 0.9937,
+      "correct": 9937,
+      "n": 10000
+    }
+  ],
+  "test_accuracy_95_percent_wilson_interval_recomputed": [
+    0.9919483693879063,
+    0.995072456691547
+  ],
+  "train_minus_validation_percentage_points": 0.36,
+  "train_minus_test_percentage_points": 0.61,
+  "selected_kind": "ensemble",
+  "selected_members_inferred_from_saved_component_curve_titles": [
+    {
+      "experiment": "08_imagenet_transfer_moderate",
+      "eval_size": 224,
+      "flip": false
+    },
+    {
+      "experiment": "09_imagenet_transfer_stronger_seed123",
+      "eval_size": 224,
+      "flip": true
+    }
+  ],
+  "ensemble_weights": null,
+  "ensemble_weights_note": "Exact weights are stored in the original selection_frozen.json in Drive and are not printed in this notebook.",
+  "confusion_matrix_provenance": "Transcribed from the embedded confusion matrix figure; row totals and diagonal independently checked.",
+  "original_notebook_sha256": "f87bc0813ad6014fc3879c6af28f43b4679764f9a280f5521eea7a7a34ab8db9"
+}

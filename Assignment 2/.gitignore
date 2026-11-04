@@ -1,0 +1,24 @@
+# Datasets, model binaries, local caches and temporary outputs
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npz
+data/
+datasets/
+artifacts/
+checkpoints/
+drive/
+original-evidence/
+# Delivery archives belong outside the GitHub source upload
+*.zip
+Thumbs.db
+.DS_Store

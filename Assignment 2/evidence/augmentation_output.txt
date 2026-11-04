@@ -1,0 +1,3 @@
+Normalized tensor range: -1.9894644021987915 2.029494285583496
+ToPILImage is demonstrated separately: CIFAR already yields PIL images.
+Normalization is applied to validation/test too. Random noise/crops/jitter are training-only.

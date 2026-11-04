@@ -1,0 +1,2 @@
+Images tensor: (32, 3, 32, 32) | labels: (32,)
+dtype: torch.float32 | range: (0.0, 1.0)

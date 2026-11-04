@@ -1,0 +1,6 @@
+evaluation,loss,accuracy,correct,n
+Baseline test,0.652656,0.7786,7786,10000
+Validation-selected scratch model test,0.13329,0.9702,9702,10000
+Selected validation,0.069044,0.9962,4981,5000
+Selected full clean training set,0.056043,0.9998,44991,45000
+Selected final test,0.074159,0.9937,9937,10000

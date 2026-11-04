@@ -1,0 +1,9 @@
+# Run in Google Colab with its matched torch/torchvision installation.
+# The saved run used torch 2.11.0+cu130 and torchvision 0.26.0+cu130.
+# Do not replace these two packages independently.
+timm>=1.0.31,<2
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.8
+scikit-learn>=1.4
+Pillow>=10

@@ -1,0 +1,44 @@
+Mounted at /content/drive
+{
+  "recorded_at": "2026-11-04T17:15:51.160894+00:00",
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "torchvision": "0.26.0+cu130",
+  "cuda": "13.0",
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "gpu_memory_GB": 39.49,
+  "amp_dtype": "torch.bfloat16",
+  "gradient_scaling": false,
+  "data_workers": 4,
+  "fast_mode": true,
+  "profile": "maximum",
+  "group": {
+    "number": 3,
+    "members": [
+      [
+        "MOHAMMAD ABDALROUF M ALNAGHMOUS",
+        "2230004028"
+      ],
+      [
+        "FAISAL ADEL MOHAMMAD JAHLAN",
+        "2230004102"
+      ],
+      [
+        "FAHAD SAAD SALEH ALMOEILI",
+        "2230004459"
+      ],
+      [
+        "ABDULLAH RAED MOHAMMED ALDALGAN",
+        "2230003902"
+      ]
+    ]
+  },
+  "timm": "1.0.31",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "matplotlib": "3.10.0",
+  "scikit-learn": "1.6.1"
+}
+Persistent results folder: /content/drive/MyDrive/ARTI502_Assignment2_HighAccuracy_v2/maximum_19e244bdf35a6d4e
+Maximum is a substantial multi-session run. Watch your Colab resource panel.
+Accuracy is not assumed. Test labels remain unopened until selection is frozen.

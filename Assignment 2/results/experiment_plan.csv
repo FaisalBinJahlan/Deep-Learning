@@ -1,0 +1,10 @@
+name,architecture,epochs,batch,effective_batch,lr,augmentation,external_pretraining,randaugment_magnitude,gradient_checkpointing
+01_baseline_no_augmentation,basic,15,128,128,0.05,none,False,0,False
+02_basic_augmentation,basic,15,128,128,0.05,basic,False,0,False
+03_lower_learning_rate,basic,15,128,128,0.01,basic,False,0,False
+04_deeper_cnn,deep,15,128,128,0.05,basic,False,0,False
+05_smaller_batch,basic,15,64,64,0.05,basic,False,0,False
+06_all_suggested_augmentations,basic,15,128,128,0.05,all_demo,False,0,False
+07_wide_resnet_randaugment,wrn28_10,200,128,128,0.1,strong,False,9,False
+08_imagenet_transfer_moderate,convnext_base.fb_in22k_ft_in1k,40,32,128,5e-05,strong,True,6,False
+09_imagenet_transfer_stronger_seed123,convnext_base.fb_in22k_ft_in1k,40,32,128,5e-05,strong,True,9,False

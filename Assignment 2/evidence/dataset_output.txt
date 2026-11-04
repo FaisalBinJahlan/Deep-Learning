@@ -1,0 +1,13 @@
+100%|██████████| 170M/170M [33:50<00:00, 84.0kB/s]
+Dataset loaded successfully: (50000, 32, 32, 3) uint8
+     class  train  validation
+  airplane   4500         500
+automobile   4500         500
+      bird   4500         500
+       cat   4500         500
+      deer   4500         500
+       dog   4500         500
+      frog   4500         500
+     horse   4500         500
+      ship   4500         500
+     truck   4500         500

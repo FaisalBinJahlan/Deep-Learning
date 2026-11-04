@@ -1,0 +1,13 @@
+                                 name                   architecture  epochs  batch  effective_batch      LR augmentation  external_pretraining  RandAugment_M  gradient_checkpointing
+          01_baseline_no_augmentation                          basic      15    128              128 0.05000         none                 False              0                   False
+                02_basic_augmentation                          basic      15    128              128 0.05000        basic                 False              0                   False
+               03_lower_learning_rate                          basic      15    128              128 0.01000        basic                 False              0                   False
+                        04_deeper_cnn                           deep      15    128              128 0.05000        basic                 False              0                   False
+                     05_smaller_batch                          basic      15     64               64 0.05000        basic                 False              0                   False
+       06_all_suggested_augmentations                          basic      15    128              128 0.05000     all_demo                 False              0                   False
+           07_wide_resnet_randaugment                       wrn28_10     200    128              128 0.10000       strong                 False              9                   False
+        08_imagenet_transfer_moderate convnext_base.fb_in22k_ft_in1k      40     32              128 0.00005       strong                  True              6                   False
+09_imagenet_transfer_stronger_seed123 convnext_base.fb_in22k_ft_in1k      40     32              128 0.00005       strong                  True              9                   False
+Maximum: two transfer recipes plus a long scratch run; multiple GPU sessions and several GB in Drive may be needed.
+Physical batch follows GPU memory and can back off after OOM. Effective batch stays fixed; changes are recorded.
+No runtime or score is promised. Check epoch timing and your Colab resource panel.

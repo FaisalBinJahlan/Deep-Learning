@@ -1,0 +1,9 @@
+# Supporting package versions printed by the recorded Colab run.
+# Historical environment record; installation on another date was not verified.
+# Python 3.13.16, CUDA 13.0, torch 2.11.0+cu130, torchvision 0.26.0+cu130.
+# Pillow version was not printed and is not invented here.
+timm==1.0.31
+numpy==2.4.6
+pandas==2.2.3
+matplotlib==3.10.0
+scikit-learn==1.6.1
