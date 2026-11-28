@@ -21,4 +21,4 @@ Each assignment has its own dependencies and execution instructions. Assignment 
 
 ## Final Project
 
-- [Deepfake Video Detection — CNN–LSTM, Colab notebooks, real results and final report](Final%20Project/).
+- [Deepfake Video Detection — CNN–LSTM Colab notebooks, experiments and results](Final%20Project/). The final report is under revision and is not currently published.

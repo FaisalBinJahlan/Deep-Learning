@@ -10,7 +10,7 @@ An executed **CNN–LSTM** deepfake video detector with a frame-level **ConvNeXt
 
 - [Initial CNN and CNN–LSTM Colab experiment](notebooks/01_ConvNeXt_CNN_LSTM_Initial.ipynb) — full preprocessing/training/evaluation code and recorded outputs.
 - [L4 Colab upgrade experiment](notebooks/02_ConvNeXt_Temporal_Upgrade_L4.ipynb) — corrected BF16/FP16, six CNN continuation epochs, 8 temporal configurations, validation selection, saved outputs and exploratory test analysis.
-- [Final academic report (PDF)](report/ARTI502_Deepfake_Final_Project_Report_Group3.pdf) / [Word](report/ARTI502_Deepfake_Final_Project_Report_Group3.docx).
+- Final report: under editorial revision; PDF will be added only after approval. No editable Word report is distributed.
 - [Initial experiment outputs](results/initial/) / [upgrade outputs](results/upgrade/) and [figures](figures/).
 - [Verification script](verify_results.py) to recalculate published test results without the private videos/checkpoints.
 
