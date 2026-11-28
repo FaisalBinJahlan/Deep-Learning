@@ -1,0 +1,34 @@
+{
+  "run_tag": "upgrade99_v1_convnext16_video_loss_v1",
+  "cnn_sha": "64451a017899c92a859b6976def0a48d72eb2bbc3d4380ff3c7e3f0cf15a5ee6",
+  "selected_cnn_path": "/content/drive/MyDrive/ARTI502_Deepfake_Upgrade99_Fixed/checkpoints/cnn_extra_best.pt",
+  "weights": {
+    "TemporalConv_seed42": 1.0
+  },
+  "threshold": 0.4,
+  "validation_metrics": {
+    "accuracy": 0.9714285714285714,
+    "precision": 0.9647887323943662,
+    "recall": 0.9785714285714285,
+    "f1": 0.9716312056737588,
+    "roc_auc": 0.9928571428571429
+  },
+  "model_specs": {
+    "TemporalConv_seed42": {
+      "kind": "upgrade",
+      "path": "/content/drive/MyDrive/ARTI502_Deepfake_Upgrade99_Fixed/checkpoints/TemporalConv_seed42_best.pt",
+      "config": {
+        "family": "TemporalConv",
+        "seed": 42,
+        "dropout": 0.2,
+        "cnn_sha": "64451a017899c92a859b6976def0a48d72eb2bbc3d4380ff3c7e3f0cf15a5ee6",
+        "epochs": 55,
+        "patience": 9,
+        "run_tag": "upgrade99_v1_convnext16_video_loss_v1"
+      }
+    }
+  },
+  "selection_rule": "predeclared validation F1 > accuracy > ROC-AUC; no test-based tuning",
+  "previous_test_was_inspected": true,
+  "new_test_status": "exploratory re-use of official 280-video test (not new blind holdout)"
+}

@@ -1,0 +1,8 @@
+{
+  "old_sha": "33246554f9f1d20670119a6ee76ecc22d906bff558dfbd6e4791c6ee6d940aa1",
+  "chosen_sha": "64451a017899c92a859b6976def0a48d72eb2bbc3d4380ff3c7e3f0cf15a5ee6",
+  "old_checkpoint": "/content/drive/MyDrive/ARTI502_Deepfake_Advanced/checkpoints/cnn_best_validation.pt",
+  "selected_checkpoint": "/content/drive/MyDrive/ARTI502_Deepfake_Upgrade99_Fixed/checkpoints/cnn_extra_best.pt",
+  "continued": true,
+  "chosen_new_checkpoint": true
+}

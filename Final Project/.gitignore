@@ -1,0 +1,15 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+*.pt
+*.pth
+*.ckpt
+*.mp4
+*.avi
+*.mov
+*.zip
+cropped_sequences/
+checkpoints/
+features/
+raw_data/

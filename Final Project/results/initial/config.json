@@ -1,0 +1,14 @@
+{
+  "seed": 42,
+  "n_videos_per_category": 1000,
+  "frames": 16,
+  "image_size": 224,
+  "min_detected": 10,
+  "gpu": "NVIDIA L4",
+  "cnn_finetune_epochs": 9,
+  "cnn_batch_videos": 4,
+  "compression": "c23",
+  "model": "ConvNeXt-Tiny",
+  "fine_tuning": "last two CNN stages plus classification head",
+  "data_split": "official FF++"
+}

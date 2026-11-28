@@ -1,0 +1,5 @@
+split,real,fake,total
+train,720,720,1440
+val,140,140,280
+test,140,140,280
+all,1000,1000,2000

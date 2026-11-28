@@ -1,0 +1,13 @@
+{
+  "exploratory_upgrade_correct": 268,
+  "n_test": 280,
+  "upgrade_wilson95": [
+    0.9265946430482654,
+    0.9753168456130161
+  ],
+  "test_previously_seen": true,
+  "previous_cnn_lstm_correct": 267,
+  "upgrade_improved_cases": 3,
+  "upgrade_regressed_cases": 2,
+  "paired_mcnemar_exact_p_value": 1.0
+}

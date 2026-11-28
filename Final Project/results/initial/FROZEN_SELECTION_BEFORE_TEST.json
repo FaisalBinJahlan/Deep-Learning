@@ -1,0 +1,23 @@
+{
+  "cnn_checkpoint_sha256": "33246554f9f1d20670119a6ee76ecc22d906bff558dfbd6e4791c6ee6d940aa1",
+  "lstm_run": 2,
+  "lstm_config": {
+    "hidden": 128,
+    "dropout": 0.4,
+    "lr": 0.0003
+  },
+  "cnn_weight": 0.5,
+  "lstm_weight": 0.5,
+  "threshold": 0.575,
+  "selected_by": "validation-only F1 > accuracy > ROC-AUC",
+  "validation_metrics": {
+    "accuracy": 0.9571428571428572,
+    "precision": 0.9776119402985075,
+    "recall": 0.9357142857142857,
+    "f1": 0.9562043795620438,
+    "roc_auc": 0.9899489795918368
+  },
+  "dataset": "FaceForensics++ original vs Deepfakes / c23",
+  "official_splits": true,
+  "test_seen_at_selection": false
+}

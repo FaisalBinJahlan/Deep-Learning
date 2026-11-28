@@ -18,3 +18,7 @@ The validation-selected ensemble achieved **99.37% test accuracy**, while its se
 ## Reproducibility
 
 Each assignment has its own dependencies and execution instructions. Assignment 2 runs in Google Colab with GPU and Drive support. Saved notebook outputs document the recorded runs; they do not guarantee identical results on retraining. Datasets, virtual environments, credentials, model checkpoints and delivery ZIP archives are excluded from this source repository.
+
+## Final Project
+
+- [Deepfake Video Detection — CNN–LSTM, Colab notebooks, real results and final report](Final%20Project/).
