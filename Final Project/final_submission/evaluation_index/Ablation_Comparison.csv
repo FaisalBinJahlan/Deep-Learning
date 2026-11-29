@@ -1,0 +1,17 @@
+ablation,run_id,frames,backbone,order,family,features,seed,accuracy,precision,recall,f1,roc_auc,trainable_parameters,evaluation_split
+frame-only,58ec7f6210b455c2,16,upgraded,ordered,CNN-only,768,42,0.95714286,0.95714286,0.95714286,0.95714286,0.99066327,769,validation
+unidirectional LSTM,2f2b056a5db9c457,16,upgraded,ordered,LSTM,768,42,0.96428571,0.96428571,0.96428571,0.96428571,0.99255102,394881,validation
+BiLSTM without attention,81b31012186dc90b,16,upgraded,ordered,BiLSTM,768,42,0.96428571,0.97101449,0.95714286,0.96402878,0.99193878,592897,validation
+BiLSTM with attention,c4c3e0b339e6e9fc,16,upgraded,ordered,BiLSTM+Attention,768,42,0.96785714,0.97122302,0.96428571,0.96774194,0.99255102,625922,validation
+BiGRU with attention,0d8c923db32404bf,16,upgraded,ordered,BiGRU+Attention,768,42,0.96428571,0.96428571,0.96428571,0.96428571,0.99188776,527106,validation
+Transformer,97a83854e235fd5c,16,upgraded,ordered,Transformer,768,42,0.96071429,0.95104895,0.97142857,0.96113074,0.99015306,745154,validation
+TemporalConv,745a6af12c23b740,16,upgraded,ordered,TemporalConv,768,42,0.96428571,0.95774648,0.97142857,0.96453901,0.99117347,722178,validation
+4 ordered frames,ec1feaf09357da39,4,upgraded,ordered,BiLSTM+Attention,768,42,0.96071429,0.95744681,0.96428571,0.96085409,0.98943878,625922,validation
+8 ordered frames,0a02fa5c914240d6,8,upgraded,ordered,BiLSTM+Attention,768,42,0.96785714,0.97810219,0.95714286,0.96750903,0.99147959,625922,validation
+16 shuffled frames,1360621258b4724a,16,upgraded,shuffled,BiLSTM+Attention,768,42,0.96428571,0.96428571,0.96428571,0.96428571,0.99244898,625922,validation
+initial fine-tuned backbone,6bb2f1f9b229ac62,16,initial,ordered,BiLSTM+Attention,768,42,0.95714286,0.95714286,0.95714286,0.95714286,0.99005102,625922,validation
+initial CNN frame head,653e0cada9244cd5,16,initial,ordered,CNN-only,768,42,0.94285714,0.96268657,0.92142857,0.94160584,0.98729592,769,validation
+repeat seed 123: CNN-only,7cd48bfc0939c25d,16,upgraded,ordered,CNN-only,768,123,0.95714286,0.95714286,0.95714286,0.95714286,0.99178571,769,validation
+repeat seed 123: BiLSTM+Attention,a9fe6dd1f907857a,16,upgraded,ordered,BiLSTM+Attention,768,123,0.96785714,0.97122302,0.96428571,0.96774194,0.99096939,625922,validation
+Frozen ImageNet CNN-only,576577b23a91b518,16,frozen_imagenet,ordered,CNN-only,768,42,0.73928571,0.75187970,0.71428571,0.73260073,0.81413265,769,validation
+Frozen ImageNet BiLSTM+Attention,99a89707fa7810f4,16,frozen_imagenet,ordered,BiLSTM+Attention,768,42,0.79642857,0.85470085,0.71428571,0.77821012,0.85122449,625922,validation
