@@ -1,0 +1,88 @@
+{
+  "source": "https://raw.githubusercontent.com/ondyari/FaceForensics/master/dataset/",
+  "mapping_file": "conversion_dict.json",
+  "official_split_files": [
+    "splits/train.json",
+    "splits/val.json",
+    "splits/test.json"
+  ],
+  "original_sequences": {
+    "train": 720,
+    "val": 140,
+    "test": 140
+  },
+  "unique_parent_videos": {
+    "train": 706,
+    "val": 139,
+    "test": 139
+  },
+  "unique_parent_videos_total": 977,
+  "overlap": [
+    {
+      "partitions": [
+        "train",
+        "val"
+      ],
+      "sequence_overlap": 0,
+      "parent_overlap": 5,
+      "affected_sequence_ids": {
+        "train": [
+          "605",
+          "639",
+          "838",
+          "876",
+          "983"
+        ],
+        "val": [
+          "606",
+          "640",
+          "837",
+          "875",
+          "982"
+        ]
+      }
+    },
+    {
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "sequence_overlap": 0,
+      "parent_overlap": 2,
+      "affected_sequence_ids": {
+        "train": [
+          "756",
+          "954"
+        ],
+        "test": [
+          "755",
+          "955"
+        ]
+      }
+    },
+    {
+      "partitions": [
+        "val",
+        "test"
+      ],
+      "sequence_overlap": 0,
+      "parent_overlap": 0,
+      "affected_sequence_ids": {
+        "val": [],
+        "test": []
+      }
+    }
+  ],
+  "excluded_test_stems": [
+    "078",
+    "078_955",
+    "755",
+    "755_759",
+    "759",
+    "759_755",
+    "955",
+    "955_078"
+  ],
+  "remaining_test_videos": 272,
+  "interpretation": "Post-hoc unchanged-score sensitivity; not a new independent test or proof of identity disjointness."
+}
